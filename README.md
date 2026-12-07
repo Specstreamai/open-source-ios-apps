@@ -2655,6 +2655,7 @@ https://newsapi.org/ — [back to top](#readme)
   -  <a href='https://github.com/JohnYezub/NewsFeed_SwiftUI_MVVM/raw/main/news2.gif'>`Screenshot 1`</a> 
   -  `2026` `swift` 
   -  ☆`16` 
+- [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 17M+ structured CSV datasets with verifiable source URLs over MCP and REST.
 ### RSS 
  
 [back to top](#readme) 
